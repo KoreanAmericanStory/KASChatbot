@@ -17,7 +17,7 @@
     '';
 
   const WELCOME =
-    "Hi! I can help you explore the Korean American Story Legacy Project — hundreds of oral-history interviews plus census data from 1910-2020. Ask about a topic, an era, a person, or demographic trends.";
+    "Hi! I can help you explore Korean American Story's content on this website. Ask me to find stories by person, topic, era, or location. You can even ask about census data on Korean Americans from 1910 to 2020.";
 
   let isSending = false;
 
