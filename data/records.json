@@ -19163,5 +19163,24 @@
     ],
     "youtube_video_id": "i5UuVrPOe18",
     "youtube_url": "https://www.youtube.com/watch?v=i5UuVrPOe18"
+  },
+  {
+    "id": 1008,
+    "title": "Judy Joo",
+    "description": "Judy Joo is a London-based chef, restaurateur, author, and television personality (Iron Chef, Top Chef). Raised in Berkeley Heights, New Jersey, as one of the only Korean American students at her school, she left a career in finance for culinary school, opened Jinjuu in London in 2014, and pushed back on critics who didn't understand Korean food.",
+    "series": "Legacy Project",
+    "series_group": "lp",
+    "core": "judy joo",
+    "contributor": "Korean American Story; Joo, Judy, interviewee",
+    "creator": "",
+    "date_recorded": "9/16/2025",
+    "keywords": "Legacy Project; Food; Chef; Restaurant; Iron Chef; Top Chef; Cookbook; Finance; Engineering; Columbia University; London; New Jersey; Korean Fried Chicken",
+    "interviewee": "Joo, Judy",
+    "youtube_override": "https://www.youtube.com/watch?v=4dhZc4B4v5g",
+    "transcript_files": [
+      "LP_20261203_Judy Joo_ENG.txt"
+    ],
+    "youtube_video_id": "4dhZc4B4v5g",
+    "youtube_url": "https://www.youtube.com/watch?v=4dhZc4B4v5g"
   }
 ]
