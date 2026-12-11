@@ -19182,5 +19182,43 @@
     ],
     "youtube_video_id": "4dhZc4B4v5g",
     "youtube_url": "https://www.youtube.com/watch?v=4dhZc4B4v5g"
+  },
+  {
+    "id": 1009,
+    "title": "Jae Yoon Bae",
+    "description": "Jae Yoon Bae is a Brooklyn-based recipe developer, content creator, and mixologist. Born in Woodside, Queens, and raised in Commack on Long Island, he talks about hyper-assimilation, defending his mother against racism during COVID-19, his chosen family and partner Nasim, and creating Korean-inspired recipes like his naengmyeon martini while pushing back on the flattening of Korean culture into trends.",
+    "series": "Legacy Project",
+    "series_group": "lp",
+    "core": "jae yoon bae",
+    "contributor": "Korean American Story; Bae, Jae Yoon, interviewee",
+    "creator": "",
+    "date_recorded": "2/25/2026",
+    "keywords": "Legacy Project; Food; Recipe Developer; Mixologist; Cocktails; Content Creator; Long Island; Queens; Brooklyn; Assimilation; COVID-19; Racism; Mother",
+    "interviewee": "Bae, Jae Yoon",
+    "youtube_override": "https://www.youtube.com/watch?v=cXmyzURDE9Y",
+    "transcript_files": [
+      "LP_20261208_Jae Yoon Bae_ENG.txt"
+    ],
+    "youtube_video_id": "cXmyzURDE9Y",
+    "youtube_url": "https://www.youtube.com/watch?v=cXmyzURDE9Y"
+  },
+  {
+    "id": 1010,
+    "title": "Kathleen Kim",
+    "description": "Kathleen Kim is a puppeteer, actress, and producer who brought Ji-Young, the first Asian American Muppet on Sesame Street, to life. Born in Woodside, Queens, and raised in New Jersey and Long Island, she found her voice at Saturday Korean school, played Toe-Knee on Awkwafina is Nora from Queens, and shares surviving cancer as a mother and honoring her immigrant mother.",
+    "series": "Legacy Project",
+    "series_group": "lp",
+    "core": "kathleen kim",
+    "contributor": "Korean American Story; Kim, Kathleen, interviewee",
+    "creator": "",
+    "date_recorded": "3/13/2026",
+    "keywords": "Legacy Project; Puppetry; Muppets; Sesame Street; Ji-Young; Acting; Television; Awkwafina; Cancer; Motherhood; Queens; Long Island; Korean School",
+    "interviewee": "Kim, Kathleen",
+    "youtube_override": "https://www.youtube.com/watch?v=X873AAZHDHQ",
+    "transcript_files": [
+      "LP_20261210_Kathleen Kim_ENG.txt"
+    ],
+    "youtube_video_id": "X873AAZHDHQ",
+    "youtube_url": "https://www.youtube.com/watch?v=X873AAZHDHQ"
   }
 ]
